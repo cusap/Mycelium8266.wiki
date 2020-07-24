@@ -17,12 +17,22 @@ Enabling IoT is a freemium feature. Each system using the IoT features must regi
 1. Place the `config.h` file from your email into your Arduino sketch folder
 2. Place the [CloudIoT MQTT File](https://github.com/cusap/Mycelium8266/blob/master/examples/sensorsiot/esp8266_mqtt.h) titled `esp8266_mqtt.h` into your Arduino sketch folder
 3. Open your sketch on the Arduino IDE
-4. In the `config.h` file, replace the `ssid`, `password`, and `timezone` fields
-For example
+4. In the `config.h` file, replace the `ssid`, `password`, and `timezone` fields. For example:
 ```
 // WIFI
 const char *ssid = "MyHomeWifi";
 const char *password = "HomeWifiPassword";
 const int timezone = -4; //-4 for ET
 ```
+5. Add the `connect()` library method into your `setup()` function. For example:
+```
+Mycelium mycel = Mycelium();
+
+void setup()
+{
+    Serial.begin(115200);
+    mycel.connect();
+}
+```
+6. Flash your microcontroller and it your data will begin sending to CUSAPP every 5 minutes!
  
