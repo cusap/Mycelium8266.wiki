@@ -12,6 +12,8 @@ This is a list of the key functions of the library. The functions are separated 
 
 ### run()
 
+### attachIndicator(void *okFunction, void *warnFunction, void *errorFunction)
+
 ## 2. IoT
 
 ### connect()
