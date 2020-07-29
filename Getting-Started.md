@@ -22,6 +22,7 @@ After adding support for the ESP8266 boards, you will need to install the librar
 6. Go **Sketch > Include Library > Manage Libraries...**
 7. Search and Install `Arduino Json` by Benoit Blanchon
 8. Search and Install `Google Cloud IoT Core JWT` by Vladimir Korukov
+9. Search and Install `MQTT` by Joel Gaehwiler
 
 ## Conclusion
 You're now ready to start using the library to grow your greens 💯 
